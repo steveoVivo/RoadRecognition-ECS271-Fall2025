@@ -1,0 +1,4 @@
+runs/detect/predict*/
+runs/detect/train/*
+!runs/detect/train/weights*
+venv

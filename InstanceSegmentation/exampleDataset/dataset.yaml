@@ -1,0 +1,6 @@
+train: ./train
+val: ./valid
+test: ./test
+
+nc: 5
+names: ['NO_tumor', 'glioma', 'meningioma', 'pituitary', 'space-occupying lesion-']
