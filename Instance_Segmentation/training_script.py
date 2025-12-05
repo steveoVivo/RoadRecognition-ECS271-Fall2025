@@ -2,7 +2,7 @@ import torch
 from ultralytics import YOLO
 
 # = = = = = = = = > STAGE 0: GLOBAL VARIABLES TO TEST WITH
-NUM_EPOCHS = 500
+NUM_EPOCHS = 400
 IMAGE_SIZE = 640
 IS_RECTANGLE = False
 
