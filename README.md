@@ -18,7 +18,7 @@ If you just want to train your own model locally, then I've abstracted functiona
 
 After getting the data, I suggest running this model from a virtual environment: `python3 -m venv venv`. Then run all python code for the project only when the venv is activated, `source venv/bin/activate`. Before running the script, make sure you have all necessary packages installed (run from your venv): `pip install ultralytics opencv-python pandas torch`. Finally, run `python training_script.py`
 
-### Infrence
+### Inference
 There are two already trained models in this folder: `segmentation.pt` - which can perform object detection for 1 of BDD100k's 10 classes, and `segmentation_limited.pt`, which only does so for cars, trucks, and busses. The bare-minimum python code to use either of these models is as follows:
 
 ```python
