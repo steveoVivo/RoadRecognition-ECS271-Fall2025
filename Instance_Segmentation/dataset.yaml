@@ -1,6 +1,6 @@
-train: ./bdd100k-yolov5_v0/training
-val: ./bdd100k-yolov5_v0/validation
-test: ./bdd100k-yolov5_v0/testing
+train: ./artifacts/bdd100k-yolov5_v0/training
+val: ./artifacts/bdd100k-yolov5_v0/validation
+test: ./artifacts/bdd100k-yolov5_v0/testing
 
 nc: 10
 names: ['pedestrian', 'rider', 'car', 'truck', 'bus', 'train', 'motorcycle', 'bicycle', 'traffic light', 'traffic sign']

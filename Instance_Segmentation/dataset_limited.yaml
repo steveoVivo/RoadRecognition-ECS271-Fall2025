@@ -1,0 +1,6 @@
+train: ./artifacts/bdd100k-yolov5_v0/training
+val: ./artifacts/bdd100k-yolov5_v0/validation
+test: ./artifacts/bdd100k-yolov5_v0/testing
+
+nc: 3
+names: ['car', 'truck', 'bus']
